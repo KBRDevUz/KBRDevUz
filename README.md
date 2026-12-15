@@ -67,14 +67,18 @@ Motto: Build boldly. Learn constantly. Improve every day.
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://kirame.uz">Kirame.uz</a></h3>
       <p>A complete shop management system for products, orders, customers, and daily business operations.</p>
-      <p><strong>Available regions</strong></p>
+      <p><strong>Available countries</strong></p>
       <p>
         <img src="https://img.shields.io/badge/Uzbekistan-🇺🇿-0099B5?style=flat-square" />
-        <img src="https://img.shields.io/badge/Russia-🇷🇺-white?style=flat-square&logoColor=black" />
         <img src="https://img.shields.io/badge/Kazakhstan-🇰🇿-00AFCA?style=flat-square" />
         <img src="https://img.shields.io/badge/Kyrgyzstan-🇰🇬-E8112D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tajikistan-🇹🇯-CE1126?style=flat-square" />
+        <img src="https://img.shields.io/badge/Turkmenistan-🇹🇲-00853A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Azerbaijan-🇦🇿-00B5E2?style=flat-square" />
+        <img src="https://img.shields.io/badge/Russia-🇷🇺-4C75A3?style=flat-square" />
+        <img src="https://img.shields.io/badge/Belarus-🇧🇾-D22730?style=flat-square" />
+        <img src="https://img.shields.io/badge/Armenia-🇦🇲-D90012?style=flat-square" />
         <img src="https://img.shields.io/badge/Moldova-🇲🇩-0046AE?style=flat-square" />
-        <img src="https://img.shields.io/badge/CIS%20Countries-More%20Soon-7C3AED?style=flat-square" />
       </p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
@@ -86,11 +90,21 @@ Motto: Build boldly. Learn constantly. Improve every day.
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
       <p>A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D, and Blockbench workflows.</p>
-      <p><strong>Languages</strong></p>
+      <p><strong>Interface languages</strong></p>
       <p>
         <img src="https://img.shields.io/badge/English-Available-7C3AED?style=flat-square&logo=googletranslate&logoColor=white" />
         <img src="https://img.shields.io/badge/Uzbek-Coming%20Soon-06B6D4?style=flat-square&logo=googletranslate&logoColor=white" />
         <img src="https://img.shields.io/badge/Russian-Coming%20Soon-2563EB?style=flat-square&logo=googletranslate&logoColor=white" />
+      </p>
+      <p><strong>Built with</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Game%20Maker%20Language-65.5%25-8A2BE2?style=flat-square" />
+        <img src="https://img.shields.io/badge/C%2B%2B-28.6%25-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+        <img src="https://img.shields.io/badge/GLSL-3.1%25-5586A4?style=flat-square&logo=opengl&logoColor=white" />
+        <img src="https://img.shields.io/badge/PowerShell-1.3%25-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-0.4%25-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/CMake-0.4%25-064F8C?style=flat-square&logo=cmake&logoColor=white" />
+        <img src="https://img.shields.io/badge/Other-0.7%25-6B7280?style=flat-square" />
       </p>
       <p>
         <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" />
