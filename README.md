@@ -11,7 +11,7 @@
 
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Vibe+Coder;Minecraft+Animation+Creator;Building+Useful+Digital+Products)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Mobile+Developer;Web+Developer;Desktop+Developer;Vibe+Coder;Minecraft+Animation+Creator)
 
 </div>
 
@@ -21,14 +21,24 @@
 Name: Doniyor Khamroqulov
 Age: 16
 Location: Namangan region, Namangan district, Uzbekistan
-Role: Full Stack Developer & Vibe Coder
+Roles: Full Stack | Mobile | Web | Desktop Developer
 Focus: Useful, modern, and creative digital products
 Languages: Uzbek, Russian, English
 Currently building: MotionForge - a Minecraft animation tool
 Motto: Build boldly. Learn constantly. Improve every day.
 ```
 
+<div align="center">
+
+[![Mobile Developer](https://img.shields.io/badge/Mobile-Developer-7C3AED?style=for-the-badge&logo=android&logoColor=white)](#)
+[![Web Developer](https://img.shields.io/badge/Web-Developer-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![Desktop Developer](https://img.shields.io/badge/Desktop-Developer-2563EB?style=for-the-badge&logo=windows&logoColor=white)](#)
+[![Full Stack](https://img.shields.io/badge/Full%20Stack-Developer-10B981?style=for-the-badge&logo=stackblitz&logoColor=white)](#)
+
+</div>
+
 - Full Stack Developer creating practical and modern applications
+- Mobile, web, and desktop developer building products across platforms
 - Vibe Coder passionate about turning ideas into polished products
 - Experienced with shop management systems and web development
 - Creating an advanced animation tool for Minecraft creators
@@ -50,13 +60,28 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 [![PHP](https://skillicons.dev/icons?i=php&theme=dark)](https://www.php.net/)
 [![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark)](https://www.typescriptlang.org/)
 [![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Rust](https://skillicons.dev/icons?i=rust&theme=dark)](https://www.rust-lang.org/)
 [![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com/)
 [![Kotlin](https://skillicons.dev/icons?i=kotlin&theme=dark)](https://kotlinlang.org/)
+[![C++](https://skillicons.dev/icons?i=cpp&theme=dark)](https://isocpp.org/)
+[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org/)
+[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org/)
+[![Dart](https://skillicons.dev/icons?i=dart&theme=dark)](https://dart.dev/)
+[![Flutter](https://skillicons.dev/icons?i=flutter&theme=dark)](https://flutter.dev/)
+[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com/)
+[![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)](https://sqlite.org/)
 [![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
 [![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/KBRDevUz)
+
+</div>
+
+<div align="center">
+
+[![XML](https://img.shields.io/badge/XML-Markup-FF6600?style=for-the-badge&logo=w3c&logoColor=white)](https://www.w3.org/XML/)
+[![JSON](https://img.shields.io/badge/JSON-Data-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
 
 </div>
 
@@ -90,6 +115,10 @@ Motto: Build boldly. Learn constantly. Improve every day.
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
       <p>A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D, and Blockbench workflows.</p>
+      <p>
+        <img src="https://img.shields.io/github/last-commit/KBRDevUz/MotionForge?style=flat-square&logo=github&label=Last%20Update&color=7C3AED" />
+        <img src="https://img.shields.io/github/v/release/KBRDevUz/MotionForge?include_prereleases&style=flat-square&logo=github&label=Latest%20Release&color=06B6D4" />
+      </p>
       <p><strong>Interface languages</strong></p>
       <p>
         <img src="https://img.shields.io/badge/English-Available-7C3AED?style=flat-square&logo=googletranslate&logoColor=white" />
@@ -119,7 +148,7 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
 </div>
 
 <div align="center">
