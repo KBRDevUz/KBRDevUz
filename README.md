@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5B21B6,100:06B6D4&height=180&section=header&text=Doniyor%20Khamroqulov&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Vibe%20Coder&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:06B6D4&height=190&section=header&text=Doniyor%20Khamroqulov&fontSize=44&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Vibe%20Coder&descAlignY=58&descSize=18" />
 
   [![Telegram](https://img.shields.io/badge/Telegram-@kbrdev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kbrdev)
   [![Instagram](https://img.shields.io/badge/Instagram-@kbrdev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kbrdev)
@@ -7,17 +7,25 @@
   [![GitHub](https://img.shields.io/badge/GitHub-KBRDevUz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBRDevUz)
 </div>
 
+<br>
+
+<div align="center">
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=8B5CF6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Vibe+Coder;Minecraft+Animation+Creator;Building+Useful+Digital+Products)
+
+</div>
+
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-```text
-Name       : Doniyor Khamroqulov
-Age        : 16
-Location   : Namangan region, Namangan district, Uzbekistan
-Role       : Full Stack Developer & Vibe Coder
-Focus      : Building useful, modern, and creative digital products
-
-Currently  : Developing MotionForge - a Minecraft animation tool
-Motto      : Build boldly. Learn constantly. Improve every day.
+```yaml
+Name: Doniyor Khamroqulov
+Age: 16
+Location: Namangan region, Namangan district, Uzbekistan
+Role: Full Stack Developer & Vibe Coder
+Focus: Useful, modern, and creative digital products
+Languages: Uzbek, Russian, English
+Currently building: MotionForge - a Minecraft animation tool
+Motto: Build boldly. Learn constantly. Improve every day.
 ```
 
 - Full Stack Developer creating practical and modern applications
@@ -25,6 +33,16 @@ Motto      : Build boldly. Learn constantly. Improve every day.
 - Experienced with shop management systems and web development
 - Creating an advanced animation tool for Minecraft creators
 - Always learning, building, and shipping something new
+
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> Spoken Languages
+
+<div align="center">
+
+[![Uzbek](https://img.shields.io/badge/Uzbek-Native-06B6D4?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
+[![Russian](https://img.shields.io/badge/Russian-Conversational-2563EB?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
+[![English](https://img.shields.io/badge/English-Conversational-7C3AED?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
+
+</div>
 
 ## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> Tech Stack
 
@@ -47,8 +65,17 @@ Motto      : Build boldly. Learn constantly. Improve every day.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://kirame.uz">Kirame.uz</a></h3>
-      <p>A complete shop management system for handling products, orders, customers, and daily business operations.</p>
+      <h3>🛒 <a href="https://kirame.uz">Kirame.uz</a></h3>
+      <p>A complete shop management system for products, orders, customers, and daily business operations.</p>
+      <p><strong>Available regions</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Uzbekistan-🇺🇿-0099B5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Russia-🇷🇺-white?style=flat-square&logoColor=black" />
+        <img src="https://img.shields.io/badge/Kazakhstan-🇰🇿-00AFCA?style=flat-square" />
+        <img src="https://img.shields.io/badge/Kyrgyzstan-🇰🇬-E8112D?style=flat-square" />
+        <img src="https://img.shields.io/badge/Moldova-🇲🇩-0046AE?style=flat-square" />
+        <img src="https://img.shields.io/badge/CIS%20Countries-More%20Soon-7C3AED?style=flat-square" />
+      </p>
       <p>
         <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
@@ -57,8 +84,14 @@ Motto      : Build boldly. Learn constantly. Improve every day.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
+      <h3>🎬 <a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
       <p>A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D, and Blockbench workflows.</p>
+      <p><strong>Languages</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/English-Available-7C3AED?style=flat-square&logo=googletranslate&logoColor=white" />
+        <img src="https://img.shields.io/badge/Uzbek-Coming%20Soon-06B6D4?style=flat-square&logo=googletranslate&logoColor=white" />
+        <img src="https://img.shields.io/badge/Russian-Coming%20Soon-2563EB?style=flat-square&logo=googletranslate&logoColor=white" />
+      </p>
       <p>
         <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" />
         <img src="https://img.shields.io/badge/Minecraft-62B47A?style=flat-square&logo=minecraft&logoColor=white" />
@@ -98,4 +131,4 @@ Motto      : Build boldly. Learn constantly. Improve every day.
   <img src="https://komarev.com/ghpvc/?username=KBRDevUz&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5B21B6,100:06B6D4&height=120&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:06B6D4&height=120&section=footer" />
