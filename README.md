@@ -4,6 +4,7 @@
   [![Telegram](https://img.shields.io/badge/Telegram-@kbrdev-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kbrdev)
   [![Instagram](https://img.shields.io/badge/Instagram-@kbrdev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kbrdev)
   [![Website](https://img.shields.io/badge/Website-khamroqulov.uz-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khamroqulov.uz)
+  [![Email](https://img.shields.io/badge/Email-hello%40khamroqulov.uz-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@khamroqulov.uz)
   [![GitHub](https://img.shields.io/badge/GitHub-KBRDevUz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBRDevUz)
 </div>
 
@@ -54,34 +55,52 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 </div>
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> Tech Stack
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> Technologies
+
+### Programming Languages
 
 <div align="center">
 
 [![PHP](https://skillicons.dev/icons?i=php&theme=dark)](https://www.php.net/)
 [![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark)](https://www.typescriptlang.org/)
-[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![Rust](https://skillicons.dev/icons?i=rust&theme=dark)](https://www.rust-lang.org/)
 [![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com/)
 [![Kotlin](https://skillicons.dev/icons?i=kotlin&theme=dark)](https://kotlinlang.org/)
 [![C++](https://skillicons.dev/icons?i=cpp&theme=dark)](https://isocpp.org/)
 [![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org/)
-[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org/)
 [![Dart](https://skillicons.dev/icons?i=dart&theme=dark)](https://dart.dev/)
-[![Flutter](https://skillicons.dev/icons?i=flutter&theme=dark)](https://flutter.dev/)
-[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com/)
-[![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)](https://sqlite.org/)
-[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/KBRDevUz)
 
 </div>
 
+### Web & App Development
+
 <div align="center">
 
+[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org/)
+[![Flutter](https://skillicons.dev/icons?i=flutter&theme=dark)](https://flutter.dev/)
+
+</div>
+
+### Databases & Data Formats
+
+<div align="center">
+
+[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com/)
+[![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)](https://sqlite.org/)
 [![XML](https://img.shields.io/badge/XML-Markup-FF6600?style=for-the-badge&logo=w3c&logoColor=white)](https://www.w3.org/XML/)
 [![JSON](https://img.shields.io/badge/JSON-Data-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
+
+</div>
+
+### Tools
+
+<div align="center">
+
+[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/KBRDevUz)
 
 </div>
 
@@ -166,6 +185,7 @@ Motto: Build boldly. Learn constantly. Improve every day.
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kbrdev)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kbrdev)
 [![Website](https://img.shields.io/badge/khamroqulov.uz-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khamroqulov.uz)
+[![Email](https://img.shields.io/badge/Email-hello%40khamroqulov.uz-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@khamroqulov.uz)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBRDevUz)
 
 </div>
