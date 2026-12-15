@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="24" x2="1110" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07131F"/>
+      <stop offset=".52" stop-color="#14283C"/>
+      <stop offset="1" stop-color="#09121F"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="170" y1="42" x2="1040" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F7FF" stop-opacity=".2"/>
+      <stop offset=".48" stop-color="#A7D9F5" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#D5F2FF" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="stroke" x1="130" y1="44" x2="1050" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3FBFF" stop-opacity=".68"/>
+      <stop offset=".5" stop-color="#C7E9FF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="text" x1="360" y1="112" x2="840" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BDEBFF"/>
+    </linearGradient>
+    <filter id="blur1" x="-100" y="-100" width="1400" height="560" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+    <filter id="shadow" x="90" y="24" width="1020" height="340" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+  <rect x="12" y="12" width="1176" height="336" rx="42" fill="url(#bg)"/>
+  <g filter="url(#blur1)" opacity=".8">
+    <circle cx="260" cy="105" r="120" fill="#35B8FF" fill-opacity=".48"/>
+    <circle cx="930" cy="250" r="140" fill="#8A7CFF" fill-opacity=".34"/>
+    <circle cx="650" cy="58" r="90" fill="#85E8FF" fill-opacity=".25"/>
+  </g>
+  <rect x="42" y="42" width="1116" height="276" rx="34" fill="#A8DDF8" fill-opacity=".05" filter="url(#shadow)"/>
+  <rect x="42" y="42" width="1116" height="276" rx="34" fill="url(#glass)" stroke="url(#stroke)" stroke-width="1.5"/>
+  <path d="M77 91C190 52 310 54 432 62" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M860 294C961 301 1048 285 1123 247" stroke="#D8F4FF" stroke-opacity=".2" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="460" y="78" width="280" height="34" rx="17" fill="#EAF8FF" fill-opacity=".11" stroke="#FFFFFF" stroke-opacity=".26"/>
+  <circle cx="480" cy="95" r="4" fill="#84E4FF"/>
+  <text x="600" y="101" fill="#DDF5FF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" font-weight="600" letter-spacing="2" text-anchor="middle">DEVELOPER PROFILE</text>
+  <text x="600" y="177" fill="url(#text)" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="48" font-weight="700" letter-spacing="-.8" text-anchor="middle">Doniyor Khamroqulov</text>
+  <text x="600" y="218" fill="#D8EFFF" fill-opacity=".9" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="19" font-weight="500" text-anchor="middle">Full Stack Developer  ·  Vibe Coder</text>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="350" y="250" width="128" height="32" rx="16" fill="#D8F2FF" fill-opacity=".1" stroke="#EAF8FF" stroke-opacity=".25"/>
+    <text x="414" y="270" fill="#E5F6FF">MOBILE</text>
+    <rect x="492" y="250" width="112" height="32" rx="16" fill="#D8F2FF" fill-opacity=".1" stroke="#EAF8FF" stroke-opacity=".25"/>
+    <text x="548" y="270" fill="#E5F6FF">WEB</text>
+    <rect x="618" y="250" width="142" height="32" rx="16" fill="#D8F2FF" fill-opacity=".1" stroke="#EAF8FF" stroke-opacity=".25"/>
+    <text x="689" y="270" fill="#E5F6FF">DESKTOP</text>
+    <rect x="774" y="250" width="126" height="32" rx="16" fill="#D8F2FF" fill-opacity=".1" stroke="#EAF8FF" stroke-opacity=".25"/>
+    <text x="837" y="270" fill="#E5F6FF">FULL STACK</text>
+  </g>
+</svg>
