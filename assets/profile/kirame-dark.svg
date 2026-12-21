@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="268" viewBox="0 0 396 268" font-family="Arial, Liberation Sans, sans-serif">
+<rect width="396" height="268" rx="28" fill="#30283c"/>
+<rect x="26" y="23" width="58" height="58" rx="19" fill="#d0bcff"/><g fill="none" stroke="#21152f" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M14 15 28 7 42 15 28 23Z"/><path d="M14 25 28 33 42 25M14 35 28 43 42 35"/></g>
+<text x="366" y="46" text-anchor="end" fill="#cac4d0" font-size="12" font-weight="700" letter-spacing=".7">COMMERCE ECOSYSTEM</text>
+<g transform="translate(344 29)" fill="none" stroke="#d0bcff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></g>
+<text x="27" y="122" fill="#f4efff" font-size="26" font-weight="700" letter-spacing="-0.8">Kirame</text>
+<text x="27" y="153" fill="#cac4d0" font-size="15.5">Intelligent commerce infrastructure for</text>
+<text x="27" y="176" fill="#cac4d0" font-size="15.5">store operations, products and business</text>
+<text x="27" y="199" fill="#cac4d0" font-size="15.5">workflows — built as a connected ecosystem.</text><rect x="28" y="222" width="44.9" height="28" rx="14" fill="#48395e"/><text x="50.45" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#21152f">PHP</text><rect x="79.9" y="222" width="96" height="28" rx="14" fill="#48395e"/><text x="127.9" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#21152f">JavaScript</text><rect x="182.9" y="222" width="44.9" height="28" rx="14" fill="#48395e"/><text x="205.35" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#21152f">Web</text>
+</svg>
