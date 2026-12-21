@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07131f"/><stop offset=".55" stop-color="#19374e"/><stop offset="1" stop-color="#222343"/></linearGradient><linearGradient id="edge"><stop stop-color="#8ee5ff" stop-opacity=".65"/><stop offset=".5" stop-color="#d8efff" stop-opacity=".18"/><stop offset="1" stop-color="#b6a4ff" stop-opacity=".7"/></linearGradient><linearGradient id="wave"><stop stop-color="#47c8ff"/><stop offset="1" stop-color="#a68bff"/></linearGradient></defs>
+<rect x="8" y="8" width="1184" height="134" rx="30" fill="url(#bg)" stroke="url(#edge)" stroke-width="2"/>
+<path d="M20 106 Q180 65 340 106 T660 106 T980 106 T1300 106" fill="none" stroke="url(#wave)" stroke-opacity=".35" stroke-width="2"><animateTransform attributeName="transform" type="translate" values="0 0;-320 0" dur="12s" repeatCount="indefinite"/></path>
+<rect x="365" y="30" width="470" height="80" rx="24" fill="#d5efff" fill-opacity=".08" stroke="url(#edge)"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="600" y="63" font-size="22" font-weight="600" fill="#e6f7ff">Thanks for visiting</text><text x="600" y="88" font-size="14" fill="#b7d9ef">Build boldly · Learn constantly · Improve every day</text></g>
+<circle cx="390" cy="70" r="4" fill="#8ceaff"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="810" cy="70" r="4" fill="#bca8ff"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle>
+</svg>
