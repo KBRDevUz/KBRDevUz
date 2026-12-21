@@ -9,10 +9,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/about-dark.svg">
-  <img src="assets/profile/about-light.svg" width="396" alt="About Doniyor Khamroqulov">
-</picture>&emsp;<picture>
+  <img src="assets/profile/about-light.svg" width="100%" alt="About Doniyor Khamroqulov">
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/stack-dark.svg">
-  <img src="assets/profile/stack-light.svg" width="396" alt="Technologies and tools">
+  <img src="assets/profile/stack-light.svg" width="100%" alt="Technologies and tools">
 </picture>
 
 <picture>
@@ -25,12 +27,14 @@
 <a href="https://kirame.uz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/kirame-dark.svg">
-    <img src="assets/profile/kirame-light.svg" width="396" alt="Kirame — intelligent commerce infrastructure">
+    <img src="assets/profile/kirame-light.svg" width="100%" alt="Kirame — intelligent commerce infrastructure">
   </picture>
-</a>&emsp;<a href="https://github.com/KBRDevUz/MotionForge">
+</a>
+
+<a href="https://github.com/KBRDevUz/MotionForge">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/motionforge-dark.svg">
-    <img src="assets/profile/motionforge-light.svg" width="396" alt="MotionForge — Minecraft animation tool">
+    <img src="assets/profile/motionforge-light.svg" width="100%" alt="MotionForge — Minecraft animation tool">
   </picture>
 </a>
 
@@ -44,7 +48,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=30283C&title_color=D0BCFF&text_color=CAC4D0&icon_color=B69AF8">
   <img src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=FAF7FF&title_color=6750A4&text_color=655D73&icon_color=8B6CCF" height="180" alt="GitHub profile statistics">
-</picture>&emsp;<picture>
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&langs_count=8&hide_border=true&bg_color=30283C&title_color=D0BCFF&text_color=CAC4D0">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&langs_count=8&hide_border=true&bg_color=FAF7FF&title_color=6750A4&text_color=655D73" height="180" alt="Most used programming languages">
 </picture>
@@ -67,17 +73,21 @@
 <a href="https://t.me/kbrdev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-telegram-dark.svg">
-    <img src="assets/profile/contact-telegram-light.svg" width="192" alt="Telegram — @kbrdev">
+    <img src="assets/profile/contact-telegram-light.svg" width="100%" alt="Telegram — @kbrdev">
   </picture>
-</a>&emsp;<a href="https://instagram.com/kbrdev">
+</a>
+
+<a href="https://instagram.com/kbrdev">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-instagram-dark.svg">
-    <img src="assets/profile/contact-instagram-light.svg" width="192" alt="Instagram — @kbrdev">
+    <img src="assets/profile/contact-instagram-light.svg" width="100%" alt="Instagram — @kbrdev">
   </picture>
-</a>&emsp;<a href="mailto:hello@khamroqulov.uz">
+</a>
+
+<a href="mailto:hello@khamroqulov.uz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contact-email-dark.svg">
-    <img src="assets/profile/contact-email-light.svg" width="192" alt="Email — hello@khamroqulov.uz">
+    <img src="assets/profile/contact-email-light.svg" width="100%" alt="Email — hello@khamroqulov.uz">
   </picture>
 </a>
 
