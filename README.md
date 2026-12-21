@@ -9,11 +9,11 @@
   <sub>To change the displayed theme, replace <code>profile-m3-violet.svg</code> in the banner image URL with your preferred theme filename.</sub>
   <br /><br />
 
-  [![Telegram](https://img.shields.io/badge/Telegram-@kbrdev-6750A4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kbrdev)
-  [![Instagram](https://img.shields.io/badge/Instagram-@kbrdev-7D5260?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kbrdev)
-  [![Website](https://img.shields.io/badge/Website-khamroqulov.uz-386A7A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khamroqulov.uz)
-  [![Email](https://img.shields.io/badge/Email-hello%40khamroqulov.uz-7D5260?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@khamroqulov.uz)
-  [![GitHub](https://img.shields.io/badge/GitHub-KBRDevUz-49454F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBRDevUz)
+  [![Telegram](assets/md3-telegram.svg)](https://t.me/kbrdev)
+  [![Instagram](assets/md3-instagram.svg)](https://instagram.com/kbrdev)
+  [![Website](assets/md3-website.svg)](https://khamroqulov.uz)
+  [![Email](assets/md3-email.svg)](mailto:hello@khamroqulov.uz)
+  [![GitHub](assets/md3-github.svg)](https://github.com/KBRDevUz)
 </div>
 
 <br>
@@ -190,11 +190,11 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-6750A4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kbrdev)
-[![Instagram](https://img.shields.io/badge/Instagram-7D5260?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/kbrdev)
+[![Telegram](assets/md3-telegram.svg)](https://t.me/kbrdev)
+[![Instagram](assets/md3-instagram.svg)](https://instagram.com/kbrdev)
 [![Website](https://img.shields.io/badge/khamroqulov.uz-386A7A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khamroqulov.uz)
-[![Email](https://img.shields.io/badge/Email-hello%40khamroqulov.uz-625B71?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@khamroqulov.uz)
-[![GitHub](https://img.shields.io/badge/GitHub-KBRDevUz-49454F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KBRDevUz)
+[![Email](assets/md3-email.svg)](mailto:hello@khamroqulov.uz)
+[![GitHub](assets/md3-github.svg)](https://github.com/KBRDevUz)
 
 </div>
 
