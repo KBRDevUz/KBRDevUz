@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="84" viewBox="0 0 804 84" font-family="Arial, Liberation Sans, sans-serif">
+<rect width="804" height="84" rx="42" fill="#211b2d"/>
+<path d="M28 42q8-10 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" fill="none" stroke="#d0bcff" stroke-width="2.5" opacity=".6" stroke-linecap="round"/>
+<path d="M548 42q8-10 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" fill="none" stroke="#d0bcff" stroke-width="2.5" opacity=".6" stroke-linecap="round"/>
+<rect x="284" y="16" width="236" height="52" rx="26" fill="#d0bcff"/>
+<g transform="translate(308 31)" fill="none" stroke="#21152f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V5q0-2 2-2h12v14H7a2 2 0 0 0 0 4h12v-4M9 7h6"/></g>
+<text x="404" y="48" text-anchor="middle" fill="#21152f" font-size="17" font-weight="700">All repositories</text>
+<g transform="translate(484 31)" fill="none" stroke="#21152f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></g>
+</svg>
