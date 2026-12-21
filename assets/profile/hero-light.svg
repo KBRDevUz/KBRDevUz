@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="224" viewBox="0 0 804 224" font-family="Arial, Liberation Sans, sans-serif">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f2edff"/><stop offset="1" stop-color="#eee7fb"/></linearGradient><linearGradient id="orb" x2="1" y2="1"><stop stop-color="#6750a4"/><stop offset="1" stop-color="#8b6ccf"/></linearGradient><clipPath id="clip"><rect width="804" height="224" rx="32"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="804" height="224" fill="url(#bg)"/>
+<circle cx="705" cy="108" r="136" fill="#6750a4" opacity=".08"><animate attributeName="r" values="130;146;130" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="705" cy="108" r="101" fill="none" stroke="#6750a4" stroke-width="1.2" stroke-dasharray="3 8" opacity=".5"/>
+<g transform="translate(705 108)"><g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="38s" repeatCount="indefinite"/><path d="M0-72 C40-88 82-45 70 4 C60 55 11 81-35 60 C-82 39-82-24-44-59 C-30-70-15-75 0-72Z" fill="url(#orb)" opacity=".85"/><circle r="52" fill="#faf7ff" opacity=".92"/><text y="14" text-anchor="middle" font-size="42" font-weight="700" letter-spacing="-2" fill="#6750a4">DK</text></g></g>
+<g fill="none" stroke="#6750a4" stroke-width="2" opacity=".65"><path d="M620 42l12 12-12 12M790 150l-12 12 12 12"/><path d="M650 192h24m-12-12v24"/></g>
+<rect x="40" y="31" width="202" height="28" rx="14" fill="#eaddff"/><text x="55" y="50" font-size="12" font-weight="700" letter-spacing="1.25" fill="#381e72">DEVELOPER PORTFOLIO</text>
+<text x="40" y="111" font-size="40" font-weight="700" letter-spacing="-1.35" fill="#211b2d">Doniyor Khamroqulov</text>
+<text x="42" y="148" font-size="18" fill="#655d73">Full Stack · Web · Desktop · Mobile</text>
+<rect x="40" y="174" width="122" height="30" rx="15" fill="#6750a4"/><text x="101" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#381e72">BUILDING IDEAS</text>
+<rect x="170" y="174" width="142" height="30" rx="15" fill="#eaddff"/><text x="241" y="194" text-anchor="middle" font-size="12" font-weight="700" fill="#381e72">UZBEKISTAN</text>
+<path d="M337 189q12-14 24 0t24 0t24 0t24 0t24 0t24 0" fill="none" stroke="#6750a4" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+</g></svg>
