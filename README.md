@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/KBRDevUz/KBRDevUz/main/assets/profile-m3-violet.svg" width="100%" alt="Material 3 profile header for Doniyor Khamroqulov" />
+  <img src="assets/md3-hero.svg" width="100%" alt="Material 3 developer profile" />
 
   <strong>🎨 Color themes:</strong>
   <a href="assets/profile-m3-violet.svg">Violet</a> ·
