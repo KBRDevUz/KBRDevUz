@@ -195,5 +195,5 @@ Motto: Build boldly. Learn constantly. Improve every day.
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07131F,50:34566D,100:9BDCF5&height=110&section=footer" />
+  <img src="https://raw.githubusercontent.com/KBRDevUz/KBRDevUz/main/assets/liquid-glass-footer.svg" width="100%" alt="Animated Liquid Glass footer" />
 </div>
