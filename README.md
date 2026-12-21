@@ -82,16 +82,16 @@ A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D,
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&theme=material-palenight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&theme=material-palenight&hide_border=true&langs_count=10" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&bg_color=21152F&title_color=D0BCFF&text_color=EADDFF&icon_color=B69AF8&hide_border=true&rank_icon=github&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&bg_color=21152F&title_color=D0BCFF&text_color=EADDFF&icon_color=B69AF8&hide_border=true&langs_count=10" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=KBRDevUz&theme=material-palenight&hide_border=true&border_radius=10" />
+  <img src="https://streak-stats.demolab.com?user=KBRDevUz&bg_color=21152F&title_color=D0BCFF&text_color=EADDFF&icon_color=B69AF8&hide_border=true&border_radius=10" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KBRDevUz&theme=material-palenight&hide_border=true&area=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KBRDevUz&bg_color=21152F&title_color=D0BCFF&text_color=EADDFF&icon_color=B69AF8&hide_border=true&area=true" />
 </div>
 
 ## 🤝 Let's Connect
