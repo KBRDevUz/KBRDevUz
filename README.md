@@ -114,6 +114,11 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 ## ✨ Featured Projects
 
+<div align="center">
+  <img src="assets/md3-projects.svg" width="100%" alt="Kirame and MotionForge project overview" />
+</div>
+
+
 <table>
   <tr>
     <td width="50%" valign="top">
