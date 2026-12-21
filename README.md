@@ -59,27 +59,25 @@ Motto: Build boldly. Learn constantly. Improve every day.
 </div>
 
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://kirame.uz">Kirame.uz</a></h3>
-      <p>A complete shop management system for products, orders, customers, and daily business operations.</p>
-      <p><strong>Target countries</strong></p>
-<div align="center"><img src="assets/md3-countries.svg" width="100%" alt="countries Material 3 panel" /></div>
+### [Kirame.uz](https://kirame.uz)
 
-      <p><strong>Stack</strong> · PHP · JavaScript · HTML · CSS</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
-      <p>A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D, and Blockbench workflows.</p>
-      <p>
-        <img src="https://img.shields.io/github/last-commit/KBRDevUz/MotionForge?style=flat-square&logo=github&label=Last%20Update&color=386A7A" />
-        <img src="https://img.shields.io/github/v/release/KBRDevUz/MotionForge?include_prereleases&style=flat-square&logo=github&label=Latest%20Release&color=6750A4" />
-      </p>
-      <p><strong>Interface languages &amp; stack</strong></p>
-<div align="center"><img src="assets/md3-motion.svg" width="100%" alt="motion Material 3 panel" /></div>
+A complete shop management system for products, orders, customers, and daily business operations.
 
-</table>
+**Target countries**
+
+<div align="center"><img src="assets/md3-countries.svg" width="100%" alt="Kirame target countries" /></div>
+
+**Stack:** PHP · JavaScript · HTML · CSS
+
+### [MotionForge](https://github.com/KBRDevUz/MotionForge)
+
+A Windows x64 Minecraft animation application inspired by Mine-imator, Prisma3D, and Blockbench workflows.
+
+<div align="center">
+  <img src="https://img.shields.io/github/last-commit/KBRDevUz/MotionForge?style=flat-square&logo=github&label=Last%20Update&color=6750A4" />
+  <img src="https://img.shields.io/github/v/release/KBRDevUz/MotionForge?include_prereleases&style=flat-square&logo=github&label=Latest%20Release&color=6750A4" />
+  <img src="assets/md3-motion.svg" width="100%" alt="MotionForge languages and stack" />
+</div>
 
 ## 📊 GitHub Activity
 
