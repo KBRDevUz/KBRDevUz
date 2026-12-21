@@ -1,13 +1,7 @@
 <div align="center">
   <img src="assets/md3-hero.svg" width="100%" alt="Material 3 developer profile" />
 
-  <strong>🎨 Color themes:</strong>
-  <a href="assets/profile-m3-violet.svg">Violet</a> ·
-  <a href="assets/profile-m3-blue.svg">Blue</a> ·
-  <a href="assets/profile-m3-green.svg">Green</a>
-  <br />
-  <sub>To change the displayed theme, replace <code>profile-m3-violet.svg</code> in the banner image URL with your preferred theme filename.</sub>
-  <br /><br />
+  
 
   [![Telegram](assets/md3-telegram.svg)](https://t.me/kbrdev)
   [![Instagram](assets/md3-instagram.svg)](https://instagram.com/kbrdev)
@@ -37,14 +31,8 @@ Currently building: MotionForge - a Minecraft animation tool
 Motto: Build boldly. Learn constantly. Improve every day.
 ```
 
-<div align="center">
+<div align="center"><img src="assets/md3-roles.svg" width="100%" alt="roles Material 3 panel" /></div>
 
-[![Mobile Developer](https://img.shields.io/badge/Mobile-Developer-6750A4?style=for-the-badge&logo=android&logoColor=white)](#)
-[![Web Developer](https://img.shields.io/badge/Web-Developer-386A7A?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
-[![Desktop Developer](https://img.shields.io/badge/Desktop-Developer-526489?style=for-the-badge&logo=windows&logoColor=white)](#)
-[![Full Stack](https://img.shields.io/badge/Full%20Stack-Developer-625B71?style=for-the-badge&logo=stackblitz&logoColor=white)](#)
-
-</div>
 
 - Full Stack Developer creating practical and modern applications
 - Mobile, web, and desktop developer building products across platforms
@@ -55,62 +43,14 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 ## 🌐 Spoken Languages
 
-<div align="center">
+<div align="center"><img src="assets/md3-languages.svg" width="100%" alt="languages Material 3 panel" /></div>
 
-[![Uzbek](https://img.shields.io/badge/Uzbek-Native-386A7A?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
-[![Russian](https://img.shields.io/badge/Russian-Conversational-526489?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
-[![English](https://img.shields.io/badge/English-Conversational-6750A4?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
-
-</div>
 
 ## 🧩 Technologies
 
-### Programming Languages
+<div align="center"><img src="assets/md3-tech.svg" width="100%" alt="tech Material 3 panel" /></div>
 
-<div align="center">
-
-[![PHP](https://skillicons.dev/icons?i=php&theme=dark)](https://www.php.net/)
-[![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![TypeScript](https://skillicons.dev/icons?i=ts&theme=dark)](https://www.typescriptlang.org/)
-[![Rust](https://skillicons.dev/icons?i=rust&theme=dark)](https://www.rust-lang.org/)
-[![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com/)
-[![Kotlin](https://skillicons.dev/icons?i=kotlin&theme=dark)](https://kotlinlang.org/)
-[![C++](https://skillicons.dev/icons?i=cpp&theme=dark)](https://isocpp.org/)
-[![Python](https://skillicons.dev/icons?i=python&theme=dark)](https://www.python.org/)
-[![Dart](https://skillicons.dev/icons?i=dart&theme=dark)](https://dart.dev/)
-
-</div>
-
-### Web & App Development
-
-<div align="center">
-
-[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![Node.js](https://skillicons.dev/icons?i=nodejs&theme=dark)](https://nodejs.org/)
-[![Flutter](https://skillicons.dev/icons?i=flutter&theme=dark)](https://flutter.dev/)
-
-</div>
-
-### Databases & Data Formats
-
-<div align="center">
-
-[![MySQL](https://skillicons.dev/icons?i=mysql&theme=dark)](https://www.mysql.com/)
-[![SQLite](https://skillicons.dev/icons?i=sqlite&theme=dark)](https://sqlite.org/)
-[![XML](https://img.shields.io/badge/XML-Markup-386A7A?style=for-the-badge&logo=w3c&logoColor=white)](https://www.w3.org/XML/)
-[![JSON](https://img.shields.io/badge/JSON-Data-625B71?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
-
-</div>
-
-### Tools
-
-<div align="center">
-
-[![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com/)
-[![GitHub](https://skillicons.dev/icons?i=github&theme=dark)](https://github.com/KBRDevUz)
-
-</div>
+[PHP](https://www.php.net/) · [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) · [TypeScript](https://www.typescriptlang.org/) · [Rust](https://www.rust-lang.org/) · [Java](https://www.java.com/) · [Kotlin](https://kotlinlang.org/) · [C++](https://isocpp.org/) · [Python](https://www.python.org/) · [Dart](https://dart.dev/) · [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) · [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) · [Node.js](https://nodejs.org/) · [Flutter](https://flutter.dev/) · [MySQL](https://www.mysql.com/) · [SQLite](https://sqlite.org/) · [XML](https://www.w3.org/XML/) · [JSON](https://www.json.org/) · [Git](https://git-scm.com/) · [GitHub](https://github.com/KBRDevUz)
 
 ## ✨ Featured Projects
 
@@ -124,25 +64,10 @@ Motto: Build boldly. Learn constantly. Improve every day.
     <td width="50%" valign="top">
       <h3>🛒 <a href="https://kirame.uz">Kirame.uz</a></h3>
       <p>A complete shop management system for products, orders, customers, and daily business operations.</p>
-      <p><strong>Available countries</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/Uzbekistan-🇺🇿-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Kazakhstan-🇰🇿-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Kyrgyzstan-🇰🇬-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Tajikistan-🇹🇯-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Turkmenistan-🇹🇲-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Azerbaijan-🇦🇿-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Russia-🇷🇺-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Belarus-🇧🇾-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Armenia-🇦🇲-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/Moldova-🇲🇩-6750A4?style=flat-square" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-625B71?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/JavaScript-7D6B35?style=flat-square&logo=javascript&logoColor=white" />
-        <img src="https://img.shields.io/badge/HTML-8C4A60?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS-386A7A?style=flat-square&logo=css&logoColor=white" />
-      </p>
+      <p><strong>Target countries</strong></p>
+<div align="center"><img src="assets/md3-countries.svg" width="100%" alt="countries Material 3 panel" /></div>
+
+      <p><strong>Stack</strong> · PHP · JavaScript · HTML · CSS</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎬 <a href="https://github.com/KBRDevUz/MotionForge">MotionForge</a></h3>
@@ -151,44 +76,24 @@ Motto: Build boldly. Learn constantly. Improve every day.
         <img src="https://img.shields.io/github/last-commit/KBRDevUz/MotionForge?style=flat-square&logo=github&label=Last%20Update&color=386A7A" />
         <img src="https://img.shields.io/github/v/release/KBRDevUz/MotionForge?include_prereleases&style=flat-square&logo=github&label=Latest%20Release&color=6750A4" />
       </p>
-      <p><strong>Interface languages</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/English-Available-386A7A?style=flat-square&logo=googletranslate&logoColor=white" />
-        <img src="https://img.shields.io/badge/Uzbek-Coming%20Soon-6750A4?style=flat-square&logo=googletranslate&logoColor=white" />
-        <img src="https://img.shields.io/badge/Russian-Coming%20Soon-526489?style=flat-square&logo=googletranslate&logoColor=white" />
-      </p>
-      <p><strong>Built with</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/Game%20Maker%20Language-65.5%25-6750A4?style=flat-square" />
-        <img src="https://img.shields.io/badge/C%2B%2B-28.6%25-386A7A?style=flat-square&logo=cplusplus&logoColor=white" />
-        <img src="https://img.shields.io/badge/GLSL-3.1%25-526489?style=flat-square&logo=opengl&logoColor=white" />
-        <img src="https://img.shields.io/badge/PowerShell-1.3%25-386A7A?style=flat-square&logo=powershell&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-0.4%25-526489?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/CMake-0.4%25-386A7A?style=flat-square&logo=cmake&logoColor=white" />
-        <img src="https://img.shields.io/badge/Other-0.7%25-625B71?style=flat-square" />
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Windows-386A7A?style=flat-square&logo=windows&logoColor=white" />
-        <img src="https://img.shields.io/badge/Minecraft-456B50?style=flat-square&logo=minecraft&logoColor=white" />
-        <img src="https://img.shields.io/badge/Animation-8C4A60?style=flat-square&logo=adobe&logoColor=white" />
-      </p>
-    </td>
-  </tr>
+      <p><strong>Interface languages &amp; stack</strong></p>
+<div align="center"><img src="assets/md3-motion.svg" width="100%" alt="motion Material 3 panel" /></div>
+
 </table>
 
 ## 📊 GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=KBRDevUz&show_icons=true&theme=material-palenight&hide_border=true&rank_icon=github&include_all_commits=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KBRDevUz&layout=compact&theme=material-palenight&hide_border=true&langs_count=10" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=KBRDevUz&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img src="https://streak-stats.demolab.com?user=KBRDevUz&theme=material-palenight&hide_border=true&border_radius=10" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KBRDevUz&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KBRDevUz&theme=material-palenight&hide_border=true&area=true" />
 </div>
 
 ## 🤝 Let's Connect
@@ -197,7 +102,7 @@ Motto: Build boldly. Learn constantly. Improve every day.
 
 [![Telegram](assets/md3-telegram.svg)](https://t.me/kbrdev)
 [![Instagram](assets/md3-instagram.svg)](https://instagram.com/kbrdev)
-[![Website](https://img.shields.io/badge/khamroqulov.uz-386A7A?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khamroqulov.uz)
+[![Website](assets/md3-website.svg)](https://khamroqulov.uz)
 [![Email](assets/md3-email.svg)](mailto:hello@khamroqulov.uz)
 [![GitHub](assets/md3-github.svg)](https://github.com/KBRDevUz)
 
