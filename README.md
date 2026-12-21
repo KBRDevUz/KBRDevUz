@@ -16,8 +16,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/projects-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/projects-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/projects-small-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/projects-small-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/projects-dark.svg">
   <img src="assets/profile/projects-light.svg" width="100%" alt="Selected projects">
 </picture>
@@ -35,8 +35,8 @@
 </a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/activity-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/activity-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/activity-small-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/activity-small-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile/activity-dark.svg">
   <img src="assets/profile/activity-light.svg" width="100%" alt="GitHub activity">
 </picture>
@@ -83,8 +83,8 @@
 
 <a href="https://github.com/KBRDevUz?tab=repositories">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/more-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/profile/more-light.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/more-small-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/profile/more-small-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile/more-dark.svg">
     <img src="assets/profile/more-light.svg" width="100%" alt="Browse all repositories">
   </picture>
