@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="268" viewBox="0 0 396 268" font-family="Arial, Liberation Sans, sans-serif">
+<rect width="396" height="268" rx="28" fill="#faf7ff"/>
+<rect x="26" y="23" width="58" height="58" rx="19" fill="#6750a4"/><g fill="none" stroke="#381e72" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 16h26v21H15z"/><path d="m19 12 5-5m13 5-5-5M21 25h.1M35 25h.1M23 31q5 5 10 0"/></g>
+<text x="366" y="46" text-anchor="end" fill="#655d73" font-size="12" font-weight="700" letter-spacing=".7">MINECRAFT ANIMATION</text>
+<g transform="translate(344 29)" fill="none" stroke="#6750a4" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></g>
+<text x="27" y="122" fill="#211b2d" font-size="26" font-weight="700" letter-spacing="-0.8">MotionForge</text>
+<text x="27" y="153" fill="#655d73" font-size="15.5">A desktop animation tool for Minecraft</text>
+<text x="27" y="176" fill="#655d73" font-size="15.5">creators, designed around expressive</text>
+<text x="27" y="199" fill="#655d73" font-size="15.5">workflows and creative control.</text><rect x="28" y="222" width="74.1" height="28" rx="14" fill="#eaddff"/><text x="65.05" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#381e72">Desktop</text><rect x="109.1" y="222" width="88.7" height="28" rx="14" fill="#eaddff"/><text x="153.45" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#381e72">Animation</text><rect x="204.8" y="222" width="88.7" height="28" rx="14" fill="#eaddff"/><text x="249.15" y="241" text-anchor="middle" font-size="12.5" font-weight="600" fill="#381e72">Minecraft</text>
+</svg>
